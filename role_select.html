@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sleep Risk Screening</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #0f172a, #164e63, #2563eb);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 750px;
+            padding: 45px 30px;
+            text-align: center;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,.3);
+        }
+
+        h1 {
+            color: #164e63;
+            margin-bottom: 12px;
+        }
+
+        p {
+            color: #64748b;
+            margin-bottom: 35px;
+        }
+
+        .roles {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .role {
+            width: 250px;
+            padding: 35px 20px;
+            border: 2px solid #e2e8f0;
+            border-radius: 15px;
+            text-decoration: none;
+            color: #164e63;
+            transition: .3s ease;
+        }
+
+        .role:hover {
+            transform: translateY(-10px);
+            border-color: #2563eb;
+            box-shadow: 0 12px 25px rgba(37,99,235,.2);
+        }
+
+        .role h2 {
+            margin-bottom: 12px;
+        }
+
+        .role span {
+            font-size: 45px;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .user:hover {
+            background: #eff6ff;
+        }
+
+        .admin:hover {
+            background: #f5f3ff;
+            border-color: #7c3aed;
+        }
+
+        @media(max-width: 550px) {
+            .roles {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .role {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Sleep Risk Screening System</h1>
+
+        <p>
+            Welcome! Please select your account type
+            to continue.
+        </p>
+
+        <div class="roles">
+
+            <a href="/user/login" class="role user">
+                <span>👤</span>
+                <h2>User</h2>
+                <p>Register or login to screen your sleep risk.</p>
+            </a>
+
+            <a href="/admin/login" class="role admin">
+                <span>🛡️</span>
+                <h2>Admin</h2>
+                <p>Login to manage the screening system.</p>
+            </a>
+
+        </div>
+    </div>
+</body>
+</html>
